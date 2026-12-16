@@ -1,5 +1,7 @@
 # OpenViking Shared Memory + Hermes→Codex/Kiro Delegation — Implementation Plan
 
+> SUPERSEDED by `2026-12-16_132000-openviking-memhub-shared-memory.md` (rev 2: memhub hostname, Cloudflare embeddings, /data, Docker analysis, OCI backup).
+
 Supersedes the earlier single-agent plan (same file). Nothing executed yet; this is the plan for review.
 
 ## 0. Goal & success criteria
